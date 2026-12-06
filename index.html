@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Monetization Services</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background:
+      radial-gradient(circle at 50% 15%, #263b48, transparent 45%),
+      #080d12;
+    color: white;
+    padding: 18px;
+}
+
+.container {
+    width: 100%;
+    max-width: 370px;
+    text-align: center;
+    padding: 30px 23px 25px;
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 25px;
+    background: linear-gradient(145deg,
+      rgba(255,255,255,0.09),
+      rgba(255,255,255,0.025));
+    box-shadow: 0 20px 65px rgba(0,0,0,0.55);
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+}
+
+.profile {
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #b8e5ff;
+    padding: 3px;
+    background: #172d3a;
+    box-shadow: 0 0 25px rgba(90,190,255,0.2);
+    margin-bottom: 17px;
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    color: #9bb3c1;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: flex;
+    width: 100%;
+    height: 53px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 13px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 13px;
+    transition: 0.25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.12);
+}
+
+.telegram {
+    background: linear-gradient(100deg,#168bd0,#36b9ef);
+    color: white;
+    box-shadow: 0 7px 22px rgba(22,139,208,0.22);
+}
+
+.whatsapp {
+    background: linear-gradient(100deg,#087d48,#20c878);
+    color: white;
+    box-shadow: 0 7px 22px rgba(32,200,120,0.16);
+}
+
+.icon {
+    font-size: 19px;
+}
+
+.description {
+    margin-top: 22px;
+    padding: 17px 12px;
+    border-top: 1px solid rgba(255,255,255,0.10);
+    border-bottom: 1px solid rgba(255,255,255,0.10);
+}
+
+.description h2 {
+    font-size: 16px;
+    margin-bottom: 9px;
+    color: #d7f0ff;
+}
+
+.description p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #aabac4;
+}
+
+.footer {
+    font-size: 10px;
+    color: #647783;
+    margin-top: 19px;
+    letter-spacing: 1px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- CHANGE PROFILE IMAGE: logo.png -->
+    <img src="logo.png" class="profile" alt="Profile Logo">
+
+    <!-- CHANGE CLIENT NAME HERE -->
+    <h1>Your Brand Name</h1>
+
+    <div class="tagline">YouTube Monetization Experts</div>
+
+    <!-- TELEGRAM BUTTON LINK -->
+    <a href="https://t.me/YOUR_TELEGRAM"
+       class="btn telegram"
+       target="_blank">
+       <span class="icon">➤</span>
+       Join Our Telegram
+    </a>
+
+    <!-- WHATSAPP BUTTON LINK -->
+    <a href="https://wa.me/YOUR_NUMBER"
+       class="btn whatsapp"
+       target="_blank">
+       <span class="icon">✆</span>
+       Contact on WhatsApp
+    </a>
+
+    <div class="description">
+        <h2>Grow Your YouTube Journey</h2>
+        <p>
+          We provide professional guidance and support
+          for YouTube monetization. Get quality service,
+          expert assistance and reliable support to
+          take your channel forward.
+        </p>
+    </div>
+
+    <div class="footer">
+        © 2026 YOUR BRAND NAME
+    </div>
+
+</div>
+
+</body>
+</html>
